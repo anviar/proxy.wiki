@@ -24,7 +24,7 @@ servers:
 
 # Docker
 ## Building image
-`docker build --network=host --tag pyproxy .`
+`docker build --tag pyproxy .`
 ## Running
 
 `docker run --detach --restart=unless-stopped --publish 1234:1080 --mount type=bind,source=/etc/pyproxy.yml,target=/opt/proxy/config.yml pyproxy`

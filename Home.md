@@ -33,7 +33,7 @@ servers:
 ## Using docker-compose
 This is easiest way.
 
-Important: please edit published port in docker-compose.yml
+**Important**: please edit published port in docker-compose.yml
 
 Building image
 

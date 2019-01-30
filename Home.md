@@ -2,4 +2,4 @@
 ## Building image
 > docker build --network=host --tag pyproxy .
 ## Running
-> docker run -v /etc/pyproxy.yml:/opt/proxy/config.yml pyproxy 
+> docker run --mount type=bind,source=/etc/pyproxy.yml,target=/opt/proxy/config.yml pyproxy
